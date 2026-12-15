@@ -1,0 +1,25 @@
+# Anasa 1.6 — Android test APK
+
+This public download repository contains the installable Android app only. The application source code remains in the private repository.
+
+## Download
+
+Download [Anasa-1.6.apk](./Anasa-1.6.apk) and open it on an Android phone. Android may ask you to allow installation from the app used to open the file. Only install it if you trust the source.
+
+- Version: 1.6 (version code 7)
+- Android package: gr.anasa.quit
+- Languages: Greek and English
+- SHA-256: $sha
+
+The app stores profile and tracking information locally on the device. Estimates are informational and are not medical advice.
+
+## Ελληνικά
+
+Κατέβασε το [Anasa-1.6.apk](./Anasa-1.6.apk) και άνοιξέ το σε Android κινητό. Το Android ίσως ζητήσει να επιτρέψεις εγκατάσταση από την εφαρμογή που άνοιξε το αρχείο. Εγκατέστησέ το μόνο εφόσον εμπιστεύεσαι την πηγή.
+
+- Έκδοση: 1.6 (version code 7)
+- Αναγνωριστικό Android: gr.anasa.quit
+- Γλώσσες: Ελληνικά και Αγγλικά
+- SHA-256: $sha
+
+Τα στοιχεία προφίλ και οι μετρήσεις αποθηκεύονται τοπικά στη συσκευή. Οι εκτιμήσεις είναι ενημερωτικές και δεν αποτελούν ιατρική συμβουλή.
