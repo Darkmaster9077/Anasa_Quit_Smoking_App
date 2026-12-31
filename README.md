@@ -4,53 +4,45 @@ This public repository contains the installable Android app only. The applicatio
 
 ## Download
 
-Download [Anasa-1.6.1.apk](https://github.com/Darkmaster9077/Anasa_Quit_Smoking_App/raw/refs/heads/main/Anasa-1.6.1.apk) and open it on an Android phone. Android may ask you to allow installation from the app used to open the file. Only install it if you trust the source.
+Download [Anasa-1.7.0.apk](https://github.com/Darkmaster9077/Anasa_Quit_Smoking_App/raw/refs/heads/main/Anasa-1.7.0.apk) and open it on an Android phone. Android may ask you to allow installation from the app used to open the file. Only install it if you trust the source.
 
-- Version: 1.6.1 (version code 8)
+- Version: 1.7.0 (version code 9)
 - Android package: `gr.anasa.quit`
 - Languages: Greek and English
-- SHA-256: `37107f028bc2d85a3461d2b2d35239c7752532d990600e491da37e9b1cda1166`
+- SHA-256: `1263124fe5a75333bf1e195050a58f024b6ae2d96a763935433294060d33b095`
 
 The app stores profile and tracking information locally on the device. Estimates are informational and are not medical advice.
 
-## Latest patch — Hourly cigarette log
+## What's new in 1.7.0 — Hourly cigarette log
 
-A patched web build with the new **hourly cigarette log** feature is available as a drop-in replacement for the Capacitor `public/` folder:
+This update adds an **hourly cigarette log** that records the time of each cigarette and the gap from the previous one.
 
-[anasa-web-patched.zip](https://github.com/Darkmaster9077/Anasa_Quit_Smoking_App/raw/refs/heads/main/anasa-web-patched.zip)
-
-What it adds:
-- Records each cigarette with date and time whenever the user taps "Κάπνισα ένα τσιγάρο".
-- New "Ανά ώρα" (Hourly) view accessible from the floating action button.
-- Per-day timeline showing time of each cigarette and the gap from the previous one.
+- New **"Ανά ώρα" (Hourly)** view accessible from the floating action button.
+- Per-day timeline showing the time of each cigarette and the gap from the previous one.
 - Daily stats: total count, average gap, shortest gap.
 - 24-hour bar chart distribution.
 - Date navigation (previous / next day).
 - CSV export (`anasa-hourly-YYYY-MM-DD.csv`).
 - Bilingual (Greek / English), matching the rest of the app.
 
-Data stays on the device: the log is stored inside the existing `anasa-data` localStorage object.
+Data stays on the device: the log is stored inside the existing `anasa-data` localStorage object. The update keeps all previously saved data.
 
 ## Ελληνικά
 
-Κατέβασε το [Anasa-1.6.1.apk](https://github.com/Darkmaster9077/Anasa_Quit_Smoking_App/raw/refs/heads/main/Anasa-1.6.1.apk) και άνοιξέ το σε Android κινητό. Το Android ίσως ζητήσει να επιτρέψεις εγκατάσταση από την εφαρμογή που άνοιξε το αρχείο. Εγκατέστησέ το μόνο εφόσον εμπιστεύεσαι την πηγή.
+Κατέβασε το [Anasa-1.7.0.apk](https://github.com/Darkmaster9077/Anasa_Quit_Smoking_App/raw/refs/heads/main/Anasa-1.7.0.apk) και άνοιξέ το σε Android κινητό. Το Android ίσως ζητήσει να επιτρέψεις εγκατάσταση από την εφαρμογή που άνοιξε το αρχείο. Εγκατέστησέ το μόνο εφόσον εμπιστεύεσαι την πηγή.
 
-- Έκδοση: 1.6.1 (version code 8)
+- Έκδοση: 1.7.0 (version code 9)
 - Αναγνωριστικό Android: `gr.anasa.quit`
 - Γλώσσες: Ελληνικά και Αγγλικά
-- SHA-256: `37107f028bc2d85a3461d2b2d35239c7752532d990600e491da37e9b1cda1166`
+- SHA-256: `1263124fe5a75333bf1e195050a58f024b6ae2d96a763935433294060d33b095`
 
 Τα στοιχεία προφίλ και οι μετρήσεις αποθηκεύονται τοπικά στη συσκευή. Οι εκτιμήσεις είναι ενημερωτικές και δεν αποτελούν ιατρική συμβουλή.
 
-## Τελευταία αλλαγή — Καταγραφή ανά ώρα
+## Τι νέο υπάρχει στην 1.7.0 — Καταγραφή ανά ώρα
 
-Μία διορθωμένη έκδοση του web layer με τη νέα λειτουργία **καταγραφής ανά ώρα** είναι διαθέσιμη ως drop-in αντικατάσταση του φακέλου `public/` του Capacitor:
+Αυτή η ενημέρωση προσθέτει **καταγραφή ανά ώρα**, η οποία αποθηκεύει την ώρα κάθε τσιγάρου και το διάστημα από το προηγούμενο.
 
-[anasa-web-patched.zip](https://github.com/Darkmaster9077/Anasa_Quit_Smoking_App/raw/refs/heads/main/anasa-web-patched.zip)
-
-Τι προσθέτει:
-- Καταγράφει κάθε τσιγάρο με ημερομηνία και ώρα όταν ο χρήστης πατάει «Κάπνισα ένα τσιγάρο».
-- Νέα οθόνη «Ανά ώρα» προσβάσιμη από το κυπαρίσσι κουμπί δράσης.
+- Νέα οθόνη **«Ανά ώρα»** προσβάσιμη από το κυπαρίσσι κουμπί δράσης.
 - Χρονοδιάγραμμα ανά ημέρα: ώρα κάθε τσιγάρου και διάστημα από το προηγούμενο.
 - Ημερήσια στατιστικά: συνολικός αριθμός, μέσο διάστημα, συντομότερο διάστημα.
 - Διάγραμμα κατανομής ανά ώρα (24ωρο).
@@ -58,4 +50,4 @@ Data stays on the device: the log is stored inside the existing `anasa-data` loc
 - Εξαγωγή CSV (`anasa-hourly-YYYY-MM-DD.csv`).
 - Δίγλωσσο (Ελληνικά / Αγγλικά), όπως και η υπόλοιπη εφαρμογή.
 
-Τα δεδομένα παραμένουν στη συσκευή: το ημερολόγιο αποθηκεύεται μέσα στο υπάρχον αντικείμενο `anasa-data` του localStorage.
+Τα δεδομένα παραμένουν στη συσκευή: το ημερολόγιο αποθηκεύεται μέσα στο υπάρχον αντικείμενο `anasa-data` του localStorage. Η ενημέρωση διατηρεί όλα τα προηγούμενα αποθηκευμένα δεδομένα.
